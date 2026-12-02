@@ -1,0 +1,12 @@
+{
+    "cSpell.words": [
+        "livros"
+    ],
+    "cucumber.features": [
+        "cypress/e2e/**/*.feature"
+    ],
+    "cucumber.glue": [
+        "cypress/e2e/**/*.js",
+        "cypress/support/**/*.js"
+    ]
+}
