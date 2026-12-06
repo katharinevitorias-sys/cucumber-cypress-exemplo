@@ -1,1 +1,10 @@
 node_modules/
+# Histórico de arquivos do VS Code
+.history/
+
+# Evidências geradas pelo Cypress
+cypress/screenshots/
+cypress/videos/
+
+# Dependências do projeto
+node_modules/

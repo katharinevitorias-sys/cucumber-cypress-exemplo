@@ -16,8 +16,16 @@ Then('devo ser direcionado para o painel administrativo', () => {
 });
 
 Then('o acesso deve ser negado', () => {
-    cy.wait('@autenticacao').its('response.statusCode').should('be.oneOf', [400, 401, 403]);
+    cy.wait('@autenticacao')
+        .its('response.statusCode')
+        .should('be.oneOf', [400, 401, 403]);
 
     cy.url().should('include', 'login.html');
+
     cy.get('#login-btn').should('be.visible');
+
+    cy.get('#alert-container')
+        .should('be.visible')
+        .and('have.class', 'alert-danger')
+        .and('contain.text', 'Email ou senha incorretos.');
 });
